@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Personal\\WebService\\WebServiceBase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|d:\\personal\\webservice\\webservicebase\\core\\endpointdescriptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|solutionrelative:core\\endpointdescriptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|d:\\personal\\webservice\\webservicebase\\core\\iendpointhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|solutionrelative:core\\iendpointhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|d:\\personal\\webservice\\webservicebase\\core\\moduleloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|solutionrelative:core\\moduleloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|d:\\personal\\webservice\\webservicebase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|d:\\personal\\webservice\\webservicebase\\modules\\examplesmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|solutionrelative:modules\\examplesmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|d:\\personal\\webservice\\webservicebase\\modules\\handlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|solutionrelative:modules\\handlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|d:\\personal\\webservice\\webservicebase\\core\\inmemoryitemstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|solutionrelative:core\\inmemoryitemstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|d:\\personal\\webservice\\webservicebase\\core\\abstractions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|solutionrelative:core\\abstractions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|d:\\personal\\webservice\\webservicebase\\core\\imodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1797E7CB-956B-4265-AFE4-32652ECFBA70}|WebServiceBase.csproj|solutionrelative:core\\imodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Handlers.cs",
+              "DocumentMoniker": "D:\\Personal\\WebService\\WebServiceBase\\Modules\\Handlers.cs",
+              "RelativeDocumentMoniker": "Modules\\Handlers.cs",
+              "ToolTip": "D:\\Personal\\WebService\\WebServiceBase\\Modules\\Handlers.cs",
+              "RelativeToolTip": "Modules\\Handlers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T09:05:13.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InMemoryItemStore.cs",
+              "DocumentMoniker": "D:\\Personal\\WebService\\WebServiceBase\\Core\\InMemoryItemStore.cs",
+              "RelativeDocumentMoniker": "Core\\InMemoryItemStore.cs",
+              "ToolTip": "D:\\Personal\\WebService\\WebServiceBase\\Core\\InMemoryItemStore.cs",
+              "RelativeToolTip": "Core\\InMemoryItemStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T06:50:08.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Abstractions.cs",
+              "DocumentMoniker": "D:\\Personal\\WebService\\WebServiceBase\\Core\\Abstractions.cs",
+              "RelativeDocumentMoniker": "Core\\Abstractions.cs",
+              "ToolTip": "D:\\Personal\\WebService\\WebServiceBase\\Core\\Abstractions.cs",
+              "RelativeToolTip": "Core\\Abstractions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T06:49:10.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExamplesModule.cs",
+              "DocumentMoniker": "D:\\Personal\\WebService\\WebServiceBase\\Modules\\ExamplesModule.cs",
+              "RelativeDocumentMoniker": "Modules\\ExamplesModule.cs",
+              "ToolTip": "D:\\Personal\\WebService\\WebServiceBase\\Modules\\ExamplesModule.cs",
+              "RelativeToolTip": "Modules\\ExamplesModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T06:47:33.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEndpointHandler.cs",
+              "DocumentMoniker": "D:\\Personal\\WebService\\WebServiceBase\\Core\\IEndpointHandler.cs",
+              "RelativeDocumentMoniker": "Core\\IEndpointHandler.cs",
+              "ToolTip": "D:\\Personal\\WebService\\WebServiceBase\\Core\\IEndpointHandler.cs",
+              "RelativeToolTip": "Core\\IEndpointHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:17:32.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Personal\\WebService\\WebServiceBase\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Personal\\WebService\\WebServiceBase\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:59:42.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EndpointDescriptor.cs",
+              "DocumentMoniker": "D:\\Personal\\WebService\\WebServiceBase\\Core\\EndpointDescriptor.cs",
+              "RelativeDocumentMoniker": "Core\\EndpointDescriptor.cs",
+              "ToolTip": "D:\\Personal\\WebService\\WebServiceBase\\Core\\EndpointDescriptor.cs",
+              "RelativeToolTip": "Core\\EndpointDescriptor.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:15:12.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ModuleLoader.cs",
+              "DocumentMoniker": "D:\\Personal\\WebService\\WebServiceBase\\Core\\ModuleLoader.cs",
+              "RelativeDocumentMoniker": "Core\\ModuleLoader.cs",
+              "ToolTip": "D:\\Personal\\WebService\\WebServiceBase\\Core\\ModuleLoader.cs",
+              "RelativeToolTip": "Core\\ModuleLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:57:23.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IModule.cs",
+              "DocumentMoniker": "D:\\Personal\\WebService\\WebServiceBase\\Core\\IModule.cs",
+              "RelativeDocumentMoniker": "Core\\IModule.cs",
+              "ToolTip": "D:\\Personal\\WebService\\WebServiceBase\\Core\\IModule.cs",
+              "RelativeToolTip": "Core\\IModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:55:39.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
